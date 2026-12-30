@@ -82,9 +82,24 @@
   .nav-links a { color: var(--muted); }
   .nav-links a:hover { color: var(--ink); text-decoration: none; }
   .nav-links a.lang { font-weight: 700; color: var(--accent); border: 1px solid var(--line); border-radius: 6px; padding: 0 8px; }
-  @media (max-width: 640px) {
-    header.nav .wrap { flex-direction: column; align-items: flex-start; height: auto; padding-top: 10px; padding-bottom: 8px; gap: 4px; }
-    .nav-links { width: 100%; overflow-x: auto; gap: 18px; padding-bottom: 4px; white-space: nowrap; }
+  html { scroll-padding-top: 72px; }
+  #menu-toggle, .menu-btn { display: none; }
+  @media (max-width: 760px) {
+    header.nav .wrap { position: relative; }
+    .menu-btn { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600; font-size: 15px;
+      color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 7px 12px; background: var(--bg); user-select: none; }
+    .menu-btn .bars, .menu-btn .bars::before, .menu-btn .bars::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; transition: transform .2s, background .2s; }
+    .menu-btn .bars::before, .menu-btn .bars::after { content: ""; position: absolute; left: 0; }
+    .menu-btn .bars::before { top: -6px; } .menu-btn .bars::after { top: 6px; }
+    #menu-toggle:checked + .menu-btn .bars { background: transparent; }
+    #menu-toggle:checked + .menu-btn .bars::before { transform: translateY(6px) rotate(45deg); }
+    #menu-toggle:checked + .menu-btn .bars::after { transform: translateY(-6px) rotate(-45deg); }
+    .nav-links { display: none; position: absolute; top: 60px; left: 0; right: 0; flex-direction: column; gap: 0;
+      background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 12px 24px rgba(0,0,0,.08); padding: 6px 24px 14px; }
+    #menu-toggle:checked ~ .nav-links { display: flex; }
+    .nav-links a { padding: 12px 0; font-size: 17px; color: var(--ink); border-bottom: 1px solid var(--line); }
+    .nav-links a:last-child { border-bottom: 0; }
+    .nav-links a.lang { align-self: flex-start; margin-top: 12px; padding: 4px 12px; border: 1px solid var(--line); }
   }
 
   .hero { padding-top: 88px; padding-bottom: 64px; }
@@ -208,7 +223,9 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top">Thanos Thomaidis</a>
-    <nav class="nav-links">
+    <input type="checkbox" id="menu-toggle" aria-hidden="true">
+    <label class="menu-btn" for="menu-toggle" aria-label="Menü"><span class="bars"></span>Menü</label>
+    <nav class="nav-links" onclick="if(event.target.tagName==='A')document.getElementById('menu-toggle').checked=false">
       <a href="#about">Über mich</a>
       <a href="#experience">Werdegang</a>
       <a href="#skills">Kenntnisse</a>
