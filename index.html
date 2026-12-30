@@ -10,6 +10,29 @@
 <meta property="og:type" content="profile">
 <meta property="og:image" content="https://anastasios-thomaidis.de/photo.jpg">
 <link rel="canonical" href="https://anastasios-thomaidis.de/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://anastasios-thomaidis.de/">
+<link rel="alternate" hreflang="de" href="https://anastasios-thomaidis.de/de/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Anastasios Thomaidis",
+  "alternateName": "Thanos Thomaidis",
+  "jobTitle": "Head of Consulting & Support",
+  "worksFor": { "@type": "Organization", "name": "Checkmk", "url": "https://checkmk.com" },
+  "url": "https://anastasios-thomaidis.de/",
+  "image": "https://anastasios-thomaidis.de/photo.jpg",
+  "email": "mailto:mail@anastasios-thomaidis.de",
+  "address": { "@type": "PostalAddress", "addressLocality": "Stuttgart", "addressCountry": "DE" },
+  "knowsLanguage": ["de", "el", "en", "fr"],
+  "sameAs": [
+    "https://linkedin.com/in/thanoscheckmk",
+    "https://github.com/AnastasiosT",
+    "https://checkmk.com/company/meet-team/anastasios-thomaidis"
+  ]
+}
+</script>
 <style>
   :root {
     --ink: #17201c;
@@ -57,6 +80,7 @@
   .nav-links { display: flex; gap: 22px; font-size: 15px; }
   .nav-links a { color: var(--muted); }
   .nav-links a:hover { color: var(--ink); text-decoration: none; }
+  .nav-links a.lang { font-weight: 700; color: var(--accent); border: 1px solid var(--line); border-radius: 6px; padding: 0 8px; }
   @media (max-width: 640px) {
     header.nav .wrap { flex-direction: column; align-items: flex-start; height: auto; padding-top: 10px; padding-bottom: 8px; gap: 4px; }
     .nav-links { width: 100%; overflow-x: auto; gap: 18px; padding-bottom: 4px; white-space: nowrap; }
@@ -147,7 +171,7 @@
     :root { --ink:#000; --muted:#333; --line:#ccc; --bg:#fff; --card:#fff; --accent:#0b6b4b; --accent-soft:#eef6f2; }
     body { font-size: 10pt; line-height: 1.4; }
     .wrap { padding: 0; max-width: none; }
-    header.nav, .buttons, .feature, .portrait, #focus, #projects, #contact, #homelab, .monogram, footer, .section-intro { display: none !important; }
+    header.nav, .buttons, .feature, .portrait, #focus, #projects, #talks, #contact, #homelab, .monogram, footer, .section-intro { display: none !important; }
     #about .section-intro { display: block !important; }
     .hero { padding: 0 0 8px; }
     .hero-grid { grid-template-columns: 1fr; }
@@ -187,10 +211,12 @@
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="cv.pdf">CV</a>
+      <a href="/cv.pdf">CV</a>
       <a href="#projects">Projects</a>
+      <a href="#talks">Talks</a>
       <a href="#homelab">Homelab</a>
       <a href="#contact">Contact</a>
+      <a class="lang" href="/de/" hreflang="de" lang="de">DE</a>
     </nav>
   </div>
 </header>
@@ -216,13 +242,13 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.6 8-5.6V7h-.4z"/></svg>
             Email
           </a>
-          <a class="btn" href="cv.pdf">
+          <a class="btn" href="/cv.pdf">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6l3.3-3.3 1.4 1.4L12 16.4l-4.7-4.7 1.4-1.4 3.3 3.3V3zM4 18h16v2H4z"/></svg>
             CV (PDF)
           </a>
         </div>
       </div>
-      <img class="portrait" src="photo.jpg" width="200" height="200" alt="Anastasios (Thanos) Thomaidis">
+      <img class="portrait" src="/photo.jpg" width="200" height="200" alt="Anastasios (Thanos) Thomaidis">
     </div>
   </div>
 
@@ -237,7 +263,7 @@
         <div class="fact"><b>3</b><span>native and fluent languages: German, Greek, English</span></div>
       </div>
       <a class="feature" href="https://checkmk.com/company/meet-team/anastasios-thomaidis">
-        <div class="feature-side"><img class="feature-photo" src="photo-small.jpg" width="80" height="80" alt=""><div class="feature-mark" aria-hidden="true">“</div></div>
+        <div class="feature-side"><img class="feature-photo" src="/photo-small.jpg" width="80" height="80" alt=""><div class="feature-mark" aria-hidden="true">“</div></div>
         <div>
           <span class="tag">Meet the team at Checkmk</span>
           <blockquote>What fascinates me most about my job at Checkmk is the flat hierarchy and the high level of flexibility.</blockquote>
@@ -362,6 +388,25 @@
     </div>
   </section>
 
+  <section id="talks">
+    <div class="wrap">
+      <h2>Talks &amp; webinars</h2>
+      <p class="section-intro">Sharing what I know with customers and the Checkmk community.</p>
+      <div class="cards">
+        <a class="card" href="https://checkmk.com/de/webinare/demand/maximizing-the-value-of-bi-englisch-on-demand">
+          <span class="tag">Webinar · 30 min · English</span>
+          <h3>Maximizing the Value of BI</h3>
+          <p>Checkmk Business Intelligence from the ground up: aggregations, BI rules and BI packs, best practices and a live technical demo. On demand at checkmk.com.</p>
+        </a>
+        <div class="card">
+          <span class="tag">Trainings &amp; workshops</span>
+          <h3>Customer trainings and webinars</h3>
+          <p>As a consultant I ran Checkmk trainings, workshops and webinars for customers and partners, remote and on-site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="skills">
     <div class="wrap">
       <h2>Skills</h2>
@@ -449,7 +494,7 @@
   <section id="contact" class="contact">
     <div class="wrap">
       <h2>Contact</h2>
-      <p class="section-intro">The best way to reach me is LinkedIn or email. You can also <a href="cv.pdf">download my CV as a PDF</a>.</p>
+      <p class="section-intro">The best way to reach me is LinkedIn or email. You can also <a href="/cv.pdf">download my CV as a PDF</a>.</p>
       <div class="buttons">
         <a class="btn primary" href="mailto:mail@anastasios-thomaidis.de">mail@anastasios-thomaidis.de</a>
         <a class="btn" href="https://linkedin.com/in/thanoscheckmk">LinkedIn</a>
@@ -463,7 +508,7 @@
 <footer>
   <div class="wrap">
     <span>© 2027 Anastasios Thomaidis · Stuttgart</span>
-    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
 
