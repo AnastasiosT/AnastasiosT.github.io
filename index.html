@@ -56,7 +56,10 @@
   .nav-links { display: flex; gap: 22px; font-size: 15px; }
   .nav-links a { color: var(--muted); }
   .nav-links a:hover { color: var(--ink); text-decoration: none; }
-  @media (max-width: 640px) { .nav-links { display: none; } }
+  @media (max-width: 640px) {
+    header.nav .wrap { flex-direction: column; align-items: flex-start; height: auto; padding-top: 10px; padding-bottom: 8px; gap: 4px; }
+    .nav-links { width: 100%; overflow-x: auto; gap: 18px; padding-bottom: 4px; white-space: nowrap; }
+  }
 
   .hero { padding-top: 88px; padding-bottom: 64px; }
   .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
@@ -119,6 +122,7 @@
   .bullets { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 16px; }
   .bullets li { margin: 3px 0; }
   .where { font-size: 13px; }
+  .more-link { margin: 20px 0 0; font-weight: 600; }
   .contact { text-align: left; }
   .print-contact { display: none; color: var(--muted); margin: 0 0 6px; }
   @page { size: A4; margin: 14mm 14mm; }
@@ -126,7 +130,7 @@
     :root { --ink:#000; --muted:#333; --line:#ccc; --bg:#fff; --card:#fff; --accent:#0b6b4b; --accent-soft:#eef6f2; }
     body { font-size: 10pt; line-height: 1.4; }
     .wrap { padding: 0; max-width: none; }
-    header.nav, .buttons, #focus, #projects, #contact, #homelab, .monogram, footer, .section-intro { display: none !important; }
+    header.nav, .buttons, .more-link, #focus, #projects, #contact, #homelab, .monogram, footer, .section-intro { display: none !important; }
     #about .section-intro { display: block !important; }
     .hero { padding: 0 0 8px; }
     .hero-grid { grid-template-columns: 1fr; }
@@ -165,6 +169,7 @@
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
       <a href="cv.pdf">CV</a>
       <a href="#projects">Projects</a>
       <a href="#homelab">Homelab</a>
@@ -214,6 +219,7 @@
         <div class="fact"><b>3</b><span>regions: NA, EMEA, APAC</span></div>
         <div class="fact"><b>3</b><span>native and fluent languages: German, Greek, English</span></div>
       </div>
+      <p class="more-link"><a href="https://checkmk.com/company/meet-team/anastasios-thomaidis">Read my "Meet the team" profile on checkmk.com →</a></p>
     </div>
   </section>
 
@@ -423,6 +429,7 @@
         <a class="btn primary" href="mailto:mail@anastasios-thomaidis.de">mail@anastasios-thomaidis.de</a>
         <a class="btn" href="https://linkedin.com/in/thanoscheckmk">LinkedIn</a>
         <a class="btn" href="https://github.com/AnastasiosT">GitHub</a>
+        <a class="btn" href="https://checkmk.com/company/meet-team/anastasios-thomaidis">Checkmk team profile</a>
       </div>
     </div>
   </section>
