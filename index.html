@@ -186,7 +186,7 @@
     :root { --ink:#000; --muted:#333; --line:#ccc; --bg:#fff; --card:#fff; --accent:#0b6b4b; --accent-soft:#eef6f2; }
     body { font-size: 10pt; line-height: 1.4; }
     .wrap { padding: 0; max-width: none; }
-    header.nav, .buttons, .feature, .portrait, #focus, #projects, #talks, #contact, #homelab, .monogram, footer, .section-intro { display: none !important; }
+    header.nav, .buttons, .feature, .portrait, #focus, #leadership, #projects, #talks, #contact, #homelab, .monogram, footer, .section-intro { display: none !important; }
     #about .section-intro { display: block !important; }
     .hero { padding: 0 0 8px; }
     .hero-grid { grid-template-columns: 1fr; }
@@ -226,6 +226,7 @@
     <label class="menu-btn" for="menu-toggle" aria-label="Menu"><span class="bars"></span>Menu</label>
     <nav class="nav-links" onclick="if(event.target.tagName==='A')document.getElementById('menu-toggle').checked=false">
       <a href="#about">About</a>
+      <a href="#leadership">Leadership</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="/cv.pdf">CV</a>
@@ -320,6 +321,41 @@
     </div>
   </section>
 
+  <section id="leadership">
+    <div class="wrap">
+      <h2>How I lead</h2>
+      <p class="section-intro">I measure my leadership by how my people grow. So far, three people on my teams have been promoted to senior roles, with more on the way.</p>
+      <div class="facts">
+        <div class="fact"><b>3</b><span>team members promoted to senior roles</span></div>
+        <div class="fact"><b>3</b><span>functions built from scratch: Presales, Customer Success, APAC team</span></div>
+        <div class="fact"><b>3</b><span>continents in one team, led remotely</span></div>
+        <div class="fact"><b>8+</b><span>years coaching kids at table tennis</span></div>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="tag">Grow people</span>
+          <h3>Promote from within</h3>
+          <p>Every team member has a development plan. I coach on real customer calls and give people room to take on bigger work. Three of them now hold senior roles.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Build</span>
+          <h3>Teams from scratch</h3>
+          <p>Grew the North American team from the ground up, then set up Presales and Customer Success as new functions with their own processes.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Scale</span>
+          <h3>Make what works repeatable</h3>
+          <p>Wrote the consultant onboarding program and rolled out the North American hiring and onboarding process to the new APAC team in Malaysia.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Lead remotely</span>
+          <h3>One team across time zones</h3>
+          <p>One team across the US, Europe and APAC, with fair coverage rotations, clear ownership and regular one-on-ones, led remotely from Germany.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="experience">
     <div class="wrap">
       <h2>Experience</h2>
@@ -343,6 +379,7 @@
             <li>Established Customer Success: QBRs, metrics packs, and adoption and retention tracking for top accounts</li>
             <li>Owned PS scoping and pricing, and ran customer scoping sessions ahead of engagements</li>
             <li>Helped build the APAC team in Malaysia by rolling out the North American hiring and onboarding process</li>
+            <li>Promoted three team members to senior roles</li>
             <li>Owned hiring, onboarding, performance reviews and development plans; enabled Sales on technical topics</li>
             <li>Owned escalation and problem management and drove continuous improvement of support quality</li>
             <li>Introduced AI-assisted workflows (Claude, Claude Code) for demos, tickets, documentation and dashboards</li>
