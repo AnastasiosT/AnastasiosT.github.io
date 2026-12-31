@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Thomaidis;Anastasios;;;
+FN:Anastasios (Thanos) Thomaidis
+NICKNAME:Thanos
+ORG:Checkmk
+TITLE:Head of Consulting & Support
+EMAIL;TYPE=INTERNET,WORK:mail@anastasios-thomaidis.de
+URL:https://anastasios-thomaidis.de
+X-SOCIALPROFILE;TYPE=linkedin:https://linkedin.com/in/thanoscheckmk
+URL;TYPE=LinkedIn:https://linkedin.com/in/thanoscheckmk
+URL;TYPE=GitHub:https://github.com/AnastasiosT
+ADR;TYPE=WORK:;;;Stuttgart;;;Germany
+NOTE:Presales, Professional Services, Support and Customer Success in IT monitoring and observability.
+END:VCARD

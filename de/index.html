@@ -252,6 +252,11 @@
   .fact, .card, .feature { box-shadow: var(--shadow); }
   a.card:hover { border-color: var(--accent); }
   @media print { :root { --bg: #fff; --hero: none; --shadow: none; } .theme-btn { display: none !important; } }
+
+  .print-only { display: none; }
+  .facts + .cards { margin-top: 16px; }
+  .bullets li.more-note { list-style: none; margin-left: -18px; font-size: 15px; }
+  @media print { .print-only { display: list-item !important; } .more-note { display: none !important; } }
 </style>
 <script>
   (function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
@@ -312,6 +317,10 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6l3.3-3.3 1.4 1.4L12 16.4l-4.7-4.7 1.4-1.4 3.3 3.3V3zM4 18h16v2H4z"/></svg>
             Lebenslauf (PDF)
           </a>
+          <a class="btn" href="/contact.vcf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.3 0-8 1.7-8 5v1h11.1a6 6 0 0 1-.1-1c0-1.7.7-3.3 1.9-4.4A13 13 0 0 0 12 14zm6 0v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+            Kontakt speichern
+          </a>
         </div>
       </div>
       <img class="portrait" src="/photo.jpg" width="200" height="200" alt="Anastasios (Thanos) Thomaidis">
@@ -325,8 +334,8 @@
       <div class="facts">
         <div class="fact"><b>12</b><span>Mitarbeitende in Nordamerika und APAC</span></div>
         <div class="fact"><b>6+</b><span>Jahre in kundennahen technischen Rollen</span></div>
-        <div class="fact"><b>3</b><span>Regionen: NA, EMEA, APAC</span></div>
-        <div class="fact"><b>3</b><span>Sprachen fließend bzw. muttersprachlich: Deutsch, Griechisch, Englisch</span></div>
+        <div class="fact"><b>3</b><span>Teammitglieder in Senior-Rollen befördert</span></div>
+        <div class="fact"><b>3</b><span>Bereiche neu aufgebaut: Presales, Customer Success, APAC-Team</span></div>
       </div>
       <a class="feature" href="https://checkmk.com/company/meet-team/anastasios-thomaidis">
         <div class="feature-side"><img class="feature-photo" src="/photo-small.jpg" width="80" height="80" alt=""><div class="feature-mark" aria-hidden="true">“</div></div>
@@ -374,8 +383,8 @@
       <h2>Wie ich führe</h2>
       <p class="section-intro">Ich messe meine Führung daran, wie sich meine Leute entwickeln. Bisher wurden drei Personen aus meinen Teams in Senior-Rollen befördert, weitere folgen.</p>
       <div class="facts">
-        <div class="fact"><b>3</b><span>Teammitglieder in Senior-Rollen befördert</span></div>
-        <div class="fact"><b>3</b><span>Bereiche neu aufgebaut: Presales, Customer Success, APAC-Team</span></div>
+        <div class="fact"><b>3</b><span>Monate von null Monitoring-Erfahrung bis sicher in Checkmk</span></div>
+        <div class="fact"><b>3</b><span>Sprachen, in denen ich führe: Deutsch, Griechisch, Englisch</span></div>
         <div class="fact"><b>3</b><span>Kontinente in einem Team, remote geführt</span></div>
         <div class="fact"><b>8+</b><span>Jahre als Tischtennistrainer für Kinder</span></div>
       </div>
@@ -425,13 +434,14 @@
             <li>Ausbau des nordamerikanischen Teams auf 8 Engineers in zwei Subteams: Presales / Customer Success sowie Support &amp; Consulting</li>
             <li>Aufbau und Führung eines eigenen Presales-Teams: Recruiting, Weiterentwicklung und Call-Coaching für Discovery, Demos, POCs und Trials mit POC-Maps</li>
             <li>Aufbau von Customer Success: QBRs, Metrics Packs sowie Adoption- und Retention-Tracking für Top-Kunden</li>
-            <li>Verantwortung für PS-Scoping und -Pricing, Scoping-Termine mit Kunden vor Projektstart</li>
-            <li>Mitaufbau des APAC-Teams in Malaysia durch Übertragung des nordamerikanischen Recruiting- und Onboarding-Prozesses</li>
+            <li class="print-only">Verantwortung für PS-Scoping und -Pricing, Scoping-Termine mit Kunden vor Projektstart</li>
+            <li class="print-only">Mitaufbau des APAC-Teams in Malaysia durch Übertragung des nordamerikanischen Recruiting- und Onboarding-Prozesses</li>
             <li>Drei Teammitglieder in Senior-Rollen befördert</li>
-            <li>Verantwortung für Recruiting, Onboarding, Mitarbeitergespräche und Entwicklungspläne; technisches Enablement des Vertriebs</li>
+            <li class="print-only">Verantwortung für Recruiting, Onboarding, Mitarbeitergespräche und Entwicklungspläne; technisches Enablement des Vertriebs</li>
             <li>3-monatigen Onboarding-Plan entwickelt, der IT-Fachkräfte ohne Monitoring-Erfahrung sicher in Checkmk einarbeitet</li>
-            <li>Verantwortung für Eskalations- und Problemmanagement, kontinuierliche Verbesserung der Supportqualität</li>
-            <li>Einführung KI-gestützter Workflows (Claude, Claude Code) für Demos, Tickets, Dokumentation und Dashboards</li>
+            <li class="print-only">Verantwortung für Eskalations- und Problemmanagement, kontinuierliche Verbesserung der Supportqualität</li>
+            <li class="print-only">Einführung KI-gestützter Workflows (Claude, Claude Code) für Demos, Tickets, Dokumentation und Dashboards</li>
+            <li class="more-note"><a href="/lebenslauf.pdf">Vollständige Liste im Lebenslauf (PDF)</a></li>
           </ul></div>
         </li>
         <li>
@@ -603,6 +613,7 @@
         <a class="btn" href="https://linkedin.com/in/thanoscheckmk">LinkedIn</a>
         <a class="btn" href="https://github.com/AnastasiosT">GitHub</a>
         <a class="btn" href="https://checkmk.com/company/meet-team/anastasios-thomaidis">Checkmk-Teamprofil</a>
+        <a class="btn" href="/contact.vcf" download>Kontakt speichern</a>
       </div>
     </div>
   </section>
@@ -610,7 +621,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2027 Anastasios Thomaidis · Stuttgart</span>
+    <span>© 2027 Anastasios Thomaidis · Stuttgart · Zuletzt aktualisiert: 31. Dezember 2026</span>
     <span><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
